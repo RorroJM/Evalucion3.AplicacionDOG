@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "763390692706",
+    "project_id": "eva3-d0958",
+    "storage_bucket": "eva3-d0958.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:763390692706:android:c62c3f7481122eefa0303b",
+        "android_client_info": {
+          "package_name": "com.example.appnoticias"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "763390692706-i5ve2ne0t20glpib377c2sde3033d8g0.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.appnoticias",
+            "certificate_hash": "a2c8f12333c73e58619beaec8d306ea4cbb96463"
+          }
+        },
+        {
+          "client_id": "763390692706-ehmte9pljio9deukuv3mtd2gpsjr471b.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDapZc9_a8bjDBZvB5LdW3brEjvEK7o1fM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "763390692706-ehmte9pljio9deukuv3mtd2gpsjr471b.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

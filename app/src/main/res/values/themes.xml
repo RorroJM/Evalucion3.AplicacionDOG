@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- 1. Base application theme. -->
+    <!-- Se ha actualizado el padre a un tema de Material Components para un look & feel moderno. -->
+    <style name="Theme.APPnoticias" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Aquí puedes personalizar los colores primarios, secundarios, etc. de tu app. -->
+        <!-- Ejemplo:
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorPrimaryVariant">@color/purple_700</item>
+        <item name="colorOnPrimary">@color/white</item>
+        -->
+    </style>
+
+    <!-- 2. Splash Screen Theme -->
+    <!-- Este es el tema que faltaba. Hereda del tema principal. -->
+    <style name="Theme.APPnoticias.Splash" parent="Theme.APPnoticias">
+        <!-- Para poner una imagen de fondo en tu Splash, descomenta la siguiente línea -->
+        <!-- y crea un drawable llamado 'splash_background'. -->
+        <!-- <item name="android:windowBackground">@drawable/splash_background</item> -->
+    </style>
+
+</resources>
